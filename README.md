@@ -15,6 +15,7 @@ This GitHub Repository serves as the public storage of materials shared in NWSS 
 - When: Third Tuesday of the month
 - Time: 2:00 PM Central Time
 - Format: Collaborative study hall with presentations
+- Hosts: Jose Palacio (Rice University) and Rebecca Schneider (Houston Health Department)
  
 ## Want to Join?
 
