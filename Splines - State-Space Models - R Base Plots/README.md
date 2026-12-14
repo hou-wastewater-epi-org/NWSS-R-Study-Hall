@@ -1,4 +1,4 @@
-#### Presentation Topic: R Base Plots with Splines and State Space Models
+### Presentation Topic: R Base Plots with Splines and State Space Models
 Learn about:
 - Layering plot elements in R base plot
 - Fitting natural cubic splines to synthetic data
