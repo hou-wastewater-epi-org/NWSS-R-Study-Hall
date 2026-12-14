@@ -2,7 +2,7 @@
  
 The NWSS R Study Hall is a collaborative space hosted by the Houston NWSS Center of Excellence for members of the NWSS community to learn, share knowledge, and build skills in R programming with a focus on wastewater surveillance.
 
-This GitHub Repository serves as the public storage of materials shared in NWSS R Study Hall calls. It houses presentation slides, code, and other resources that are approved for public sharing.”
+This GitHub Repository serves as the public storage of materials shared in NWSS R Study Hall calls. It houses presentation slides, code, and other resources that are approved for public sharing.
  
 ## NWSS R Study Hall Goals
 
